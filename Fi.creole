@@ -1,0 +1,33 @@
+==== Manuscript name and Mosser link  ====
+
+Cambridge, Fitzwilliam Museum, McLean MS 181. Mosser: Fi.
+
+==== Original construction  ====
+
+34 quires of 8 (272 folios) and five quires of 6: 302 folios. 
+
+==== Missing folios  ====
+
+None.
+
+==== Added folios ====
+
+Additional folios are pasted in to three of the quires of six: before the first folio of  quire 17 (after 128, the last of quire 16), after the 5th folio of quire 27 (folio 211), and the fifth folio of quire 31 (folio 239).  These are labelled 128a, 211a and 239a in this foliation.  
+
+====  Notes  ====
+
+Note that these additional leaves were added in the initial writing of the manuscript. Thus the additional leaf pasted at the beginning of quire 17 (folio 128a) is glued to the verso of the last folio of the quire: that is, to the verso of the congugate of the following leaf, and then folded around the spine in order to appear before the following leaf. Both of the other additional leaves, 211a and 239a, appear after the fifth leaf in each quire of six, but are similarly glued to the recto of the first bifolium of the preceding sheet (that is, to the recto of the second folio in the quire), and then folded around the spine in order to appear after the conjugate of the second folio (that is, after the fifth folio of the quire).  This can only have occurred while the manuscript was still in loose sheets, before it was bound.  In all three folios too, the text is written continuously across the added folios, as part of the same initial copying. It appears the scribe realized that in each of these quires there was less text than was needed for a quire of eight, but too much for a quire of six, and so in each case he created a quire of seven.  This suggests that exemplars may have arrived piece-meal during the copying. This explains quire 27 well, where SH (with L23) fits neatly into the expanded quire, with the PR headlink beginning in the last lines of the last verso of the quire.  But it does not explain either quires 17 or 31, in each of which the additional folio is actually blank on the verso, with the blank page coinciding with a tale break, occurring between FK and WBP in quire 17, and between TM and L29 in 31.  In these cases, one would have thought that the scribe could have avoided the need for an extra folio simply by abridging the text, a practice he employs (almost, to extreme) throughout the verse of the manuscript -- for example, omitting the last twenty lines of L29 to fit the link into a single folio (240), or contracting the 100 plus lines of L36 to just 8 lines, to fit at the base of folio 260r.  However, the hypothesis of discontinuous arrival of copy is supported by other evidence: notably the whole blank folio following SU (158), and the blank verso (within a quire) following SQ (102v).
+
+
+The first folio of the manuscript has been cancelled, without loss of text. GP begins on 2r.
+
+==== Concordance of the traditional foliation (as reported by Mosser) and the new foliation  ====
+
+|Traditional (Mosser)|New CT foliation|
+|1-128|1-128|
+|129 |128a|
+|130-212 |129-211|
+|213| 211a|
+|214-241| 212-239|
+|242 |239a|
+|243-305 |240-302|
