@@ -1,0 +1,29 @@
+==== Manuscript name and Mosser link  ====
+
+Cambridge, Trinity College MS R.3.3. Mosser: Tc1.
+
+==== Original construction  ====
+
+17 quires of 8: 136 folios.
+
+==== Missing folios  ====
+
+The seventh leaf is missing from quire 8 (folio 63); the last leaf is missing from quire 13 (folio 104); the last four leaves are missing from the last quire (folios 133-136)
+
+==== Added folios  ====
+
+None.
+
+==== Absent text corresponding to the missing folio  ====
+ 
+FR 269-end (c. 95 lines), L11 (presumed, c. 45 lines), SU 1-5 (folio 63); MO 425-576 (folio 104); PA 807-end (Folios 133-136).
+
+==== Notes  ====
+
+None.
+
+==== Concordance of the traditional foliation (as reported by Mosser) and the new foliation  ====
+|Traditional (Mosser)	|New CT foliation |
+|1-62 | 1-62|
+|63-102 | 64-103|
+|103-130 | 105-132|
