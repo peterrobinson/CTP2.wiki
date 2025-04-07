@@ -1,0 +1,28 @@
+==== Manuscript name and Mosser link  ====
+
+London, British Library Sloane MS 1009. Mosser: Sl3.
+
+==== Original construction  ====
+
+TM occupies 20 folios of 61 surviving folios in the first volume of this manuscript, containing medieval English and Latin texts. TM was originally in a single quire of 24, commencing on folio 29.
+
+==== Missing folios  ====
+
+The second (folio 30) and last three leaves (folios 50-52) 
+
+==== Added folios  ====
+
+None.
+
+==== Absent text corresponding to the missing folio  ====
+ 
+The first leaf of this quire (folio 29) appears to be present, but in mutilated form, with the last extant text on 29v being in TM 29. The next folio commences in TM 68, suggesting that it is the second leaf, not the first (as Mosser supposes), which is missing.  TM finishes on leaf 21 of the quire (folio 49v) at TM 876.
+
+==== Notes  ====
+
+None.
+
+==== Concordance of the traditional foliation (as reported by Mosser) and the new foliation  ====
+|Traditional (Mosser)	|New CT foliation |
+|29 | 29|
+|30-48 | 31-49|
