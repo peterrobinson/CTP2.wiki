@@ -1,0 +1,29 @@
+==== Manuscript name and Mosser link  ====
+
+ London, British Library Royal MS 17.d.xv. Mosser: Ry1.
+ 
+==== Original construction  ====
+
+This foliation refers only to the first section of the manuscript, containing CT. This part of the manuscript had 26 quires of 12: 312 folios.
+
+==== Missing folios  ====
+
+The first leaf is missing from the first quire (folio 1); the third leaf is missing from the thirteenth quire (folio 147); the eleventh leaf is missing from the fifteenth quire (folio 179); the third leaf is missing from the twentieth quire (folio 231);the last seven leaves are missing from the last quire (folios 306-312).
+
+==== Added folios  ====
+
+
+==== Absent text corresponding to the missing folio  ====
+ 
+ GP 1-68 (folio 1); FR 150-211 (folio 147); PA 376-end (folios 306-312).  There appears to be nothing lost corresponding to Folio 179 (L13 finishes top 178v, FK starts on 180r), or to folio 231 (PD finishes halfway down 230v, SH starts on 232r).
+
+==== Notes  ====
+
+A large space is left after the end of TT at the base of 245r, with L28 commencing some way down 245v. MO finishes at 680.
+
+==== Concordance of the traditional foliation (as reported by Mosser) and the new foliation  ====
+|Traditional (Mosser)	|New CT foliation |
+|1-145 | 2-146|
+|146-176 | 148-178|
+|177-227 | 180-230|
+|228-301 | 232-305|
