@@ -1,0 +1,35 @@
+==== Manuscript name and Mosser link  ====
+
+Stonyhurst, Clitheroe, Lancashire, Stonyhurst College MS. Mosser: St.
+
+==== Original construction  ====
+
+8 quires of 8 (64 folios) and a final irregular quire, foliated by Mosser as "5+1": 69 folios.
+
+==== Missing folios  ====
+
+None.
+
+==== Added folios  ====
+
+A singleton added after the last leaf of quire 8, hence "64a" in our numbering. 
+
+==== Absent text corresponding to the missing folio  ====
+ 
+
+==== Notes  ====
+
+TM is on folios 35r-45r in our numbering. In the traditional foliation, folios 10 and 11 are numerated as "10" and "10*", folios 49 and 50 as "48" and "48*".
+
+Note the omission of TM 170-203 on 40r, and the abbreviation of the text  in 44r col a, between TM 351 and 437; 44v col a, between TM 450-533; 45r col a, between TM 547-654; 45v col b between TM 677 and 911.
+
+==== Concordance of the traditional foliation (as reported by Mosser) and the new foliation  ====
+|Traditional (Mosser)	|New CT foliation |
+|1-10 | 1-10|
+|10* | 11|
+|11-47 | 12-48|
+|48 | 49|
+|48* | 50|
+|49-62 | 51-64|
+|63 | 64a|
+|64-68 | 65-69|
