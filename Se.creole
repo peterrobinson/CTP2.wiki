@@ -1,0 +1,31 @@
+==== Manuscript name and Mosser link  ====
+
+ Oxford, Bodleian Library MS Arch. Selden. B. 14 [s.c. 3360]. Mosser: Se.
+
+==== Original construction  ====
+
+38 quires of 8 plus a bifolium (306 folios).
+
+==== Missing folios  ====
+
+None. 
+
+==== Added folios  ====
+
+There are traces of a bifolium inserted before the final bifolium (ie, around folios 305-6), apparently originally holding a musical text; a scrap of this is visible after folio 306.
+
+==== Absent text corresponding to the missing folio  ====
+ 
+None. 
+
+==== Notes  ====
+
+These quires are followed by two bifolia, which are included in the traditional foliation but which may not be part of the original manuscript. The manuscript is bound with three parchment fly leaves, containing a fifteenth-century liturgical calendar. These are included in the traditional foliation, but not in this foliation.  Both the traditional foliation and this foliation ignore a sheet of manuscript music bound at the front and back, which previously was a pastedown.  The traditional foliation skipped from 174 (=folio 171) to 176 (=folio 172). CT finishes on 306v.
+
+As with several other mss, MO breaks off abruptly, at MO 768, at the end of fol. 201v.
+
+==== Concordance of the traditional foliation (as reported by Mosser) and the new foliation  ====
+|Traditional (Mosser)	|New CT foliation |
+|4-174 | 1-171|
+|176-310 | 172-306|
+
