@@ -1,0 +1,25 @@
+==== Manuscript name and Mosser link  ====
+
+New Haven, Yale University, Takamiya Deposit, Beinecke Library MS 22. Mosser: Si.
+
+==== Original construction  ====
+
+10 quires of 8: 80 folios.
+
+==== Missing folios  ====
+
+Folio 80.
+
+==== Added folios  ====
+
+None.
+
+==== Absent text corresponding to the missing folio  ====
+ 
+ None. SU, the last text in the ms, finished on 77v.
+
+==== Notes  ====
+
+==== Concordance of the traditional foliation (as reported by Mosser) and the new foliation  ====
+|Traditional (Mosser)	|New CT foliation |
+|1-79 | 1-79|
