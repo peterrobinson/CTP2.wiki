@@ -1,33 +1,29 @@
 ==== Manuscript name and Mosser link  ====
 
-Lincoln, Cathedral Library MS 110=A.4.18. Mosser: Ln.
+Manchester, John Rylands Library, English MS 113. Mosser: Ma.
 
 ==== Original construction  ====
 
-33 quires of 8 (264 folios) and one quire of 10, the 33rd quire: 274 folios. 
+8 quires of 24 (192 folios), prefixed by a gathering of three bifolia (6 folios) and followed by a single bifolium. The first folio of the prefixed gathering is used as a pastedown, and we exclude it (following Mosser) from this foliation: thus, 199 folios.
 
 ==== Missing folios  ====
 
-The first five leaves are missing from quire 1; the second leaf from quire 8 (folio 58); the fourth leaf from quire 9 (folio 68); the last leaf from quire 11 (folio 88). PA breaks off at the end of the last surviving quire in PA 565, with the last pages damaged. Around two quires of 8 would have been needed to accommodate the missing text of PA.
+The last two leaves of the final quire of 24, folios 196 and 197 (not noted by Mosser).  The Tales end on the recto of folio 194.
 
- ==== Added folios  ====
+==== Added folios  ====
+
+None.
+
+==== Absent text corresponding to the missing folios  ====
  
  None.
  
- ==== Absent text corresponding to the missing folio  ====
+ ==== Notes  ====
 
-GP 1-382 (folios 1-5); L3 15-end, CO 1-50 (folio 58); ML 574-650 (folio 68); ME 305-382 (folio 88); PA 566-end (missing quires at end).
+The Canterbury Tales begins on the first folio of the eight gatherings of 24 and finishes on 194r: the recto of the 21st folio of the last quire. An unrelated poem and a list of kings appear on the verso of this folio, and on the next folio, which is the last remaining of this quire as the final two leaves are not present. Two conjugate leaves, folios 198-199, are bound last in the manuscript. It appears that in the course of its original construction, a gathering of three bifolia (six leaves) was prefixed before the first of these eight gatherings.  The first of these leaves was used as a pastedown, as noted above.  The next two leaves of this first gathering (folios 1 and 2) are blank, and three short poems are written by the scribe of the Canterbury Tales section on the next three leaves (folios 3-5) of the first gathering.  Thus, the first leaf of the second gathering, on which the Tales start, is folio 6.
 
-==== Notes  ====
-
-Unusually (uniquely?) L17 is divided, with 1-22 used as a headlink to WBP. The first 17 lines are written by Mosser's scribe B into a 17 line space left by Mosser's scribe A, 18-22 in the margin.
-
-Note space left at end PD and before SH
  
-==== Concordance of the traditional foliation (as reported by Mosser) and the new foliation  ====
+new foliation  ====
 
 |Traditional (Mosser)	|New CT foliation |
-|1-52|6-57|
-|53-61|59-67|
-|62-80|69-87|
-|81-266 |89-274|
+|1-195|1-195|
