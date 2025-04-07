@@ -1,0 +1,41 @@
+==== Manuscript name and Mosser link  ====
+
+Oxford, Bodleian Library MS Rawlinson poet. 149 [s.c. 14641]. Mosser: Ra2.
+
+==== Original construction  ====
+
+23 quires of 8 (184 folios) and a final quire of six: 190 folios.
+
+==== Missing folios  ====
+
+The fourth, eleventh and twelfth quires (folios 25-32, 81-96) are missing. The first five leaves are missing from the first quire (folios 1-5); the third leaf from the second quire (folio 11); the fourth leaf from the third quire (folio 20); the outer and inner bifolia 1.8 4.5 from the fifth quire (folios 33, 36-37, 40); the first seven folios from the sixth quire (folios 41-47); the sixth folio from the eighth quire (folio 62); the last folio from the ninth quire (folio 72); the seventh folio from quire 17 (folio 135); the inner three bifolia 2.7 3.6 4.5 from quire 21 (folios 162-167); the fifth folio from quire 23 (folio 181); the last folio of quire 24,the last folio in the manuscript (folio 190; RT finishes on 189v).
+
+==== Added folios  ====
+
+None.
+
+==== Absent text corresponding to the missing folio  ====
+ 
+GP 1-432 (folios 1-5); KT 54-129 (folio 11); KT 841-931 (folio 20), KT 1280-2086 (folios 25-33),  L1 22-end, MI 1-123 (c. 54 lines+123, folios 36-37), MI 304-end, L2, RE 1-281 (c. 360 +66 + 281= c. 700 lines, folios 40-47); ML 920-999 ESTIMATED images missing (folio 62); ME 760-end, ?, TG 1-266 (c. 410+266; hence space for additional c. 850 lines,folios 81-96); CY 316-453 (folio 135); MO 112-end, L30 [presumed], NP 1-172 (folios 162-167; 6 at 148 lines=888= MO c. 660 [long version] + L30 54 [long version?] + NP 172); PA 481-536 (folio 181).
+
+==== Notes  ====
+
+SQ finishes half way down 71r (Mosser; image is missing). The verso, 71v is blank, and folio 72 (presumably blank) is absent. The same abbreviated SU is here as elsewhere. TM is abbreviated on 154v, 155r.
+
+==== Concordance of the traditional foliation (as reported by Mosser) and the new foliation  ====
+
+|Traditional (Mosser)	|New CT foliation |
+|1-5 | 6-10|
+|6-13 | 12-19|
+|14-17 | 21-24|
+|18-19 | 34-35|
+|20-21 | 38-39|
+|22-35 | 48-61|
+|36-44 | 63-71|
+|45-52 | 73-80|
+|53-85 | 97-129|
+|85a | 130|
+|86-89 | 131-134|
+|90-115 | 136-161|
+|116-128 | 168-180|
+|129-136 | 182-189|
