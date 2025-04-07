@@ -1,0 +1,20 @@
+==== Manuscript name and Mosser link  ====
+
+Paris, Bibliothèque Nationale Fonds anglais MS 39. Mosser: Ps.
+
+==== Original construction  ====
+
+The complete manuscript had 5 quires of 12 (quires 1-2, 4-5, 7; 60 folios); one of 14 (the third) and one of 10 (the sixth): 84 folios. There are no missing folios. The recto of the the last folio of quire 6 (folio 72) is blank, as is the last folio of the last quire (folio 84, following MA). SQ TT MO and CY are severely abbreviated. L28 finishes at the top of the first column folio 72r with a rubric signalling that TM should follow, and the rest of the sheet is blank, as is 72v. 
+
+==== Missing folios  ====
+
+None
+
+==== Absent text corresponding to the missing folio  ====
+ 
+None
+
+==== Concordance of the traditional foliation (as reported by Mosser) and the new foliation  ====
+
+|Traditional (Mosser)	|New CT foliation |
+|1-84 |1-84|
