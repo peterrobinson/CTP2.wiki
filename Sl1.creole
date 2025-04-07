@@ -1,0 +1,35 @@
+==== Manuscript name and Mosser link  ====
+
+London, British Library Sloane MS 1685. Mosser: Sl1.
+
+==== Original construction  ====
+
+30 quires of 8 (240 folios), and at least one additional quire.
+
+==== Missing folios  ====
+
+The whole of the first quire and the first leaf of the second quire (folio 9) are missing.	The seventh leaf is missing from the third quire (folio 23); the first leaf from the fourth quire (folio 25); the second and third leaves from quire 10 (folios 74 and 75); the sixth leaf from quire 12 (folio 94); the sixth leaf from quire 17 (folio 134); the fourth and eighth leaves from quire 18 (folios 140 and 144); the third leaf from quire 20 (folio 155).
+
+==== Added folios  ====
+
+None.
+
+==== Absent text corresponding to the missing folio  ====
+ 
+GP 1-648 (folios 1-9); KT 721-792 (folio 23); KT 865-936 (folio 25); TG 826-end, L7 1-67(c. 75 + 67 lines); SQ 283-256 (folio 94); WBT 1225-end [c. 12 lines], FR 1-20 and presumed L10 [c. 36 lines] (folio 134); L11 15-end [c. 30 lines], SU 1-40 (folio 140); SU 259-330 (folio 144; no blank page inserted in ms); CL 603-674 (folio 155).  NP stops at the base of 240v, the last folio of the last extant quire, at line 604. The presence of a catchword at the base of this page suggests at least one additional quire was present in the original manuscript.
+
+==== Notes  ====
+
+The ending of SU is abbreviated, as in several other mss, to omit the detail of the farting. MO stops at 680, as do other MSS.
+
+==== Concordance of the traditional foliation (as reported by Mosser) and the new foliation  ====
+|Traditional (Mosser)	|New CT foliation |
+|1-13 | 10-22|
+|14 | 24|
+|15-62 | 26-73|
+|63-80 | 76-93|
+|81-119 | 95-133|
+|120-124 | 135-139|
+|125-127 | 141-143|
+|128-137 | 145-154|
+|138-222 | 156-240|
