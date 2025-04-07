@@ -1,0 +1,21 @@
+==== Manuscript name and Mosser link  ====
+
+Wynkyn de Worde, Westminster, 1498. Mosser: Wy.
+
+==== Original construction  ====
+
+5 quires of 4 (20 folios; quires a-b, t, y, .:.), 4 quires of  8 (32 folios; quires c-d, r-s), 17 quires of 6 folios (102 folios; quires e-q [excluding j], u, x, z, &, &con;): 154 folios. 
+
+==== Missing folios  ====
+
+Folio u6.  It appears the entire outermost sheet of quire u was removed and replaced by a singleton at the beginning of the quire (u1), with no conjunct u6.
+
+==== Added folios  ====
+
+None.
+
+==== Absent text corresponding to the missing folio  ====
+ 
+ None. NP 220 on u5v is followed by NP 221 on u6r.
+
+==== Notes  ====
