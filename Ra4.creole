@@ -1,0 +1,25 @@
+==== Manuscript name and Mosser link  ====
+
+Oxford, Bodleian Library  MS Rawlinson C.86 [s.c. 11951]. Mosser: Ra4.
+
+==== Original construction  ====
+
+This is an exceptionally complex manuscript, containing two sections of the Tales (CL PR) which occupy some 30 of the manuscripts 189 folios.  The foliation given by Mosser follows Boffey, Griffiths and Meale in giving the intended order of the many items in the manuscript.  We follow here that foliation, without adjusting for missing folios as we do elsewhere. CL occupies 156v-173v, PR 174v-177v, with the two texts separated in the reconstructed order by various brief pieces.
+
+==== Missing folios  ====
+
+==== Added folios  ====
+
+
+==== Absent text corresponding to the missing folio  ====
+ 
+
+==== Notes  ====
+
+==== Concordance of the traditional foliation (as reported by Mosser) and the new foliation  ====
+|Traditional (Mosser)	|New CT foliation |
+|2-21 | 1-20|
+|22 |22|
+|24-271 |23-270|
+|272-272 |273-275 ????|
+
